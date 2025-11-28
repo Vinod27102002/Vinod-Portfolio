@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vinod Kumar Reddy | Portfolio</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ----------- ROOT THEME ----------- */
+:root {
+  --primary: #3b82f6;
+  --text-dark: #111;
+  --text-light: #555;
+  --bg-light: #ffffff;
+  --card-bg: #f3f6fc;
+  --radius: 18px;
+  --shadow: 0px 10px 35px rgba(0,0,0,0.12);
+  --shadow-soft: 0px 6px 20px rgba(0,0,0,0.08);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+}
+
+/* ----------- HEADER ----------- */
+header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-soft);
+  z-index: 99;
+}
+
+.navbar {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--primary);
+  animation: fadeDown 1s ease;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  font-size: 15px;
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* ----------- HERO SECTION ----------- */
+.hero {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  animation: slideLeft 1s ease;
+}
+
+.hero-title span {
+  color: var(--primary);
+}
+
+.hero-sub {
+  margin: 18px 0;
+  font-size: 17px;
+  color: var(--text-light);
+  animation: fadeUp 1.3s ease;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0px 8px 20px rgba(59,130,246,0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* ----------- HERO IMAGE ----------- */
+.hero img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 200px;
+  box-shadow: var(--shadow);
+  animation: fadeIn 1.5s ease;
+}
+
+/* ----------- SECTIONS ----------- */
+section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 60px auto;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: var(--primary);
+  animation: fadeDown 0.8s ease;
+}
+
+/* ----------- SKILLS ----------- */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  padding: 8px 16px;
+  background: var(--card-bg);
+  border-radius: 30px;
+  font-size: 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* ----------- PROJECT CARDS ----------- */
+.project-card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 20px;
+}
+
+/* ----------- CONTACT ----------- */
+.contact-box {
+  background: var(--card-bg);
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: 16px;
+}
+
+/* ----------- FOOTER ----------- */
+footer {
+  text-align: center;
+  padding: 18px;
+  color: var(--text-light);
+  background: var(--card-bg);
+}
+
+/* ----------- ANIMATIONS ----------- */
+@keyframes fadeUp {
+  from {opacity: 0; transform: translateY(25px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+@keyframes fadeDown {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+@keyframes slideLeft {
+  from {opacity: 0; transform: translateX(-40px);}
+  to {opacity: 1; transform: translateX(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+    <div class="logo">VINOD KUMAR REDDY</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="about">
+  <div>
+    <h1 class="hero-title">Hi, I'm<br><span>VINOD KUMAR REDDY KESHIREDDY</span></h1>
+    <p class="hero-sub">
+      Full Stack Developer | Node.js | Python | Java | SQL  
+      Passionate about building real-world web applications.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects"><button class="btn btn-primary">My Projects</button></a>
+      <a href="#contact"><button class="btn btn-outline">Contact Me</button></a>
+    </div>
+  </div>
+
+  <div>
+    <img src="Vinod.jpg" alt="Vinod Photo">
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills">
+    <span class="skill">Python</span>
+    <span class="skill">Core Java</span>
+    <span class="skill">Node.js</span>
+    <span class="skill">Express.js</span>
+    <span class="skill">SQL / MySQL</span>
+    <span class="skill">HTML / CSS</span>
+    <span class="skill">JavaScript</span>
+    <span class="skill">React.js</span>
+    <span class="skill">Angular</span>
+    <span class="skill">AWS</span>
+    <span class="skill">Pandas</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project-card">
+    <h3>To-Do List Web App</h3>
+    <p>Full-stack CRUD application using Node.js, Express, MySQL and Fetch API.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Secure Password Generator</h3>
+    <p>Python tool to generate secure, customizable passwords.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Wind Energy Control System</h3>
+    <p>Designed turbine control strategy for efficient battery charging.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact-box">
+    📞 <strong>+91 8886474904</strong><br>
+    📧 kesireddyvinodkumarreddy888@gmail.com <br>
+    🔗 GitHub: github.com/Vinod27102002 <br>
+    🔗 LinkedIn: linkedin.com/in/keshireddy-vinod-kumar-reddy-381a1b253 <br>
+    📍 Nandyal, India
+  </div>
+</section>
+
+<footer>
+  © 2025 Vinod Kumar Reddy. All rights reserved.
+</footer>
+
+</body>
+</html>
